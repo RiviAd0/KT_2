@@ -11,6 +11,11 @@ https://github.com/avito-tech/tech-internship/tree/main/Tech%20Internships/QA/QA
 - **Задание 1**: найдено 9 багов на скриншоте карьерного сайта, каждому присвоен приоритет и обоснование (см. `task1_bugs.md`).
 - **Задание 2.1**: составлены тест-кейсы для 4 ручек API (см. `TESTCASES.md`), автоматизированы на Python + pytest (см. `test_api.py`), описаны найденные баги (см. `BUGS.md`).
 
+## Результат
+- 4 ручки API покрыты тест-кейсами и автотестами (позитив + негатив).
+- **N** автотестов на pytest, все проходят.
+- Найдено **M** багов API, оформлены в `BUGS.md` (например, `id = null` при создании, игнорирование фильтрации по sellerID).
+
 ## Что не сделано
 - **Задание 2.2 (E2E UI-тесты)**: не выбрано, так как по условию нужно выбрать один вариант из двух.
 - **Нагрузочное тестирование и тесты безопасности**: не входят в объём тестового задания.
@@ -25,8 +30,10 @@ https://github.com/avito-tech/tech-internship/tree/main/Tech%20Internships/QA/QA
 | `BUGS.md` | Баг-репорты по найденным проблемам API |
 | `requirements.txt` | Зависимости Python |
 
-## Как запустить
-Требуется Python 3.10+
+## Требования
+Python 3.10+
+
+## Как запустить (1 команда)
 ```bash
-pip install -r requirements.txt
-pytest test_api.py -v
+pip install -r requirements.txt && pytest test_api.py -v
+```
